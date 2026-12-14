@@ -8,171 +8,8 @@
         content="Kostenlos Gitarre lernen: verständliche Musiktheorie, Akkorde und PDF-Begleitbücher für Anfänger.">
     <title>Gitarre verstehen – Kostenlos Gitarre lernen</title>
     <link rel="icon" href="logo.jpg">
-    <style>
-        :root {
-            color-scheme: dark;
-            --bg: #0d1929;
-            --gold: #e5c779;
-            --mint: #82d8b7;
-            --muted: #b7c5d6
-        }
-
-        * {
-            box-sizing: border-box
-        }
-
-        body {
-            margin: 0;
-            background: var(--bg);
-            color: #f3f5fa;
-            font: 17px/1.65 system-ui, sans-serif
-        }
-
-        main,
-        nav,
-        footer {
-            max-width: 1000px;
-            margin: auto;
-            padding: 24px
-        }
-
-        nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 12px;
-            flex-wrap: wrap
-        }
-
-        a {
-            color: var(--gold)
-        }
-
-        nav a {
-            text-decoration: none
-        }
-
-        header {
-            text-align: center;
-            padding: 20px 0 20px;
-            margin-top: -20px;
-            
-        }
-
-        header img {
-            width: 120px;
-            border-radius: 20px
-        }
-
-        h1 {
-            font-size: clamp(32px, 6vw, 58px);
-            line-height: 1.1;
-            color: var(--gold);
-            margin: 18px 0
-        }
-
-        h2 {
-            font-size: 26px;
-            color: var(--gold);
-            line-height: 1.3
-        }
-
-        h3 {
-            margin: 0;
-            color: #fff
-        }
-
-        p {
-            margin: 10px 0 20px
-        }
-
-        .lead {
-            max-width: 650px;
-            margin: 20px auto;
-            color: var(--muted)
-        }
-
-        .tag {
-            color: var(--mint);
-            font-size: 14px;
-            letter-spacing: 2px;
-            text-transform: uppercase
-        }
-
-        .button {
-            display: inline-block;
-            background: var(--gold);
-            color: #111c30;
-            font-weight: 750;
-            padding: 12px 22px;
-            border-radius: 9px;
-            text-decoration: none
-        }
-
-        .button:hover {
-            background: #f5dc9a
-        }
-
-        .panel {
-            background: #142338;
-            border: 1px solid #34445a;
-            border-radius: 16px;
-            padding: 24px;
-            margin: 20px 0 40px
-        }
-
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-            gap: 14px
-        }
-
-        .lesson {
-            background: #142338;
-            border: 1px solid #34445a;
-            border-radius: 12px;
-            padding: 20px
-        }
-
-        .num {
-            color: var(--mint);
-            font-size: 13px;
-            font-weight: 700;
-            letter-spacing: 1px
-        }
-
-        .muted {
-            color: var(--muted)
-        }
-
-        footer {
-            border-top: 1px solid #34445a;
-            color: var(--muted);
-            font-size: 14px
-        }
-
-        a:focus-visible {
-            outline: 3px solid var(--mint);
-            outline-offset: 5px
-        }
-
-        @media(max-width:500px) {
-
-            main,
-            nav,
-            footer {
-                padding: 18px
-            }
-
-            .panel {
-                padding: 18px
-            }
-
-            header {
-                padding-top: 5px
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
+   
 </head>
 
 <body>
@@ -220,17 +57,195 @@
                     <h3>Moll-Akkorde</h3>
                     <p class="muted">Kleine Terz, A-Moll, D-Moll und E-Moll.</p>
                 </article>
+                <article class="lesson">
+                    <div class="num">LEKTION 05</div>
+                    <h3>C-Dur, E-Dur und F-Dur</h3>
+                    <p class="muted">Weitere Dur-Akkorde und dein erster kleiner Barrégriff.</p>
+                </article>
             </div>
         </section>
+        
         <section class="panel">
             <h2>Gemeinsam Gitarre lernen</h2>
-            <p>Neue Unterrichtsvideos findest du auf Instagram und TikTok.</p><a
-                href="https://www.instagram.com/gitarre.verstehen/">Instagram · @gitarre.verstehen</a>
-            <p class="muted">TikTok: Profil-Link folgt.</p>
+            <p>Neue Unterrichtsvideos findest du auf Instagram und TikTok.</p>
+
+            <div class="social-links">
+                <a href="https://www.instagram.com/gitarre.verstehen/"
+                    target="_blank" rel="noopener noreferrer">
+                    Instagram · @gitarre.verstehen
+                </a>
+
+                <a href="https://www.tiktok.com/@gitarre.verstehen"
+                    target="_blank" rel="noopener noreferrer">
+                    TikTok · @gitarre.verstehen
+                </a>
+            </div>
         </section>
+
     </main>
-    <footer>Gitarre verstehen · Verstehen statt auswendig lernen.<br>Website-Entwurf – rechtliche Angaben vor
-        Veröffentlichung ergänzen.</footer>
+   
+    <footer>
+        <p>Gitarre verstehen · Verstehen statt auswendig lernen.</p>
+        <p>© 2026 Peter Pazsint – Gitarre verstehen</p>
+
+        <details class="legal" id="impressum">
+            <summary>Impressum</summary>
+
+            <h3>Angaben zum Anbieter</h3>
+            <p>
+                Peter Pazsint<br>
+                Frankfurter Straße 106A<br>
+                34121 Kassel<br>
+                Deutschland
+            </p>
+
+            <h3>Kontakt</h3>
+            <p>
+                E-Mail:
+                <a href="mailto:gitarre.verstehen@gmail.com">
+                    gitarre.verstehen@gmail.com
+                </a>
+            </p>
+
+            <h3>Über dieses Projekt</h3>
+            <p>
+                Gitarre verstehen ist ein kostenloses Lernangebot
+                zur Vermittlung von Gitarrenkenntnissen und
+                Musiktheorie.
+            </p>
+        </details>
+
+        <details class="legal" id="datenschutz">
+            <summary>Datenschutzerklärung</summary>
+
+            <h3>1. Verantwortlicher</h3>
+            <p>
+                Peter Pazsint<br>
+                Frankfurter Straße 106A<br>
+                34121 Kassel<br>
+                Deutschland<br>
+                E-Mail:
+                <a href="mailto:gitarre.verstehen@gmail.com">
+                    gitarre.verstehen@gmail.com
+                </a>
+            </p>
+
+            <h3>2. Hosting und Serverprotokolle</h3>
+            <p>
+                Diese Webseite wird bei Netlify, Inc., USA,
+                gehostet. Beim Aufruf der Webseite können
+                technisch notwendige Daten verarbeitet werden.
+                Dazu gehören insbesondere die IP-Adresse,
+                Datum und Uhrzeit des Zugriffs, aufgerufene
+                Dateien sowie Informationen zum Browser.
+            </p>
+            <p>
+                Die Verarbeitung dient der Bereitstellung,
+                Stabilität und Sicherheit der Webseite.
+                Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO.
+                Die Speicherung erfolgt entsprechend den
+                technischen und gesetzlichen Erfordernissen.
+            </p>
+            <p>
+                Eine Verarbeitung von Daten außerhalb der
+                Europäischen Union, insbesondere in den USA,
+                ist möglich. Netlify verweist hierfür auf das
+                EU-US Data Privacy Framework und gegebenenfalls
+                auf EU-Standardvertragsklauseln.
+            </p>
+            <p>
+                Weitere Informationen:
+                <a href="https://www.netlify.com/privacy/"
+                   target="_blank" rel="noopener noreferrer">
+                    Datenschutz bei Netlify
+                </a>
+            </p>
+
+            <h3>3. Cookies und Tracking</h3>
+            <p>
+                Diese Webseite verwendet im eigenen HTML-Code
+                keine Cookies, keine Werbetracker und keine
+                eingebundenen Analyse-Skripte.
+                Eine Benutzerregistrierung ist nicht erforderlich.
+            </p>
+
+            <h3>4. PDF-Downloads</h3>
+            <p>
+                Die bereitgestellten PDF-Begleitbücher können
+                kostenlos und ohne Registrierung heruntergeladen
+                werden. Dabei können die unter Hosting genannten
+                technischen Zugriffsdaten verarbeitet werden.
+            </p>
+
+            <h3>5. Kontakt per E-Mail</h3>
+            <p>
+                Bei einer Kontaktaufnahme per E-Mail werden
+                die E-Mail-Adresse und die übermittelten
+                Informationen zur Bearbeitung der Anfrage
+                verarbeitet.
+            </p>
+            <p>
+                Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO
+                beziehungsweise bei vertragsbezogenen Anfragen
+                Art. 6 Abs. 1 lit. b DSGVO.
+                Die Daten werden gelöscht, sobald sie nicht mehr
+                benötigt werden und keine gesetzlichen
+                Aufbewahrungspflichten entgegenstehen.
+            </p>
+            <p>
+                Für die E-Mail-Kommunikation wird Gmail
+                von Google verwendet. Eine Datenverarbeitung
+                außerhalb der EU ist möglich.
+                Weitere Informationen:
+                <a href="https://policies.google.com/privacy?hl=de"
+                   target="_blank" rel="noopener noreferrer">
+                    Datenschutzerklärung von Google
+                </a>
+            </p>
+
+            <h3>6. Externe Links</h3>
+            <p>
+                Diese Webseite enthält Links zu Instagram
+                und TikTok. Es werden keine Videos oder
+                Social-Media-Plugins dieser Anbieter direkt
+                eingebunden.
+                Beim Aufrufen der externen Angebote gelten
+                die Datenschutzbestimmungen der jeweiligen
+                Anbieter.
+            </p>
+
+            <h3>7. Deine Rechte</h3>
+            <p>
+                Du hast nach Maßgabe der DSGVO das Recht auf
+                Auskunft, Berichtigung, Löschung, Einschränkung
+                der Verarbeitung, Datenübertragbarkeit und
+                Widerspruch gegen die Verarbeitung deiner
+                personenbezogenen Daten.
+            </p>
+            <p>
+                Du hast insbesondere das Recht, aus Gründen,
+                die sich aus deiner besonderen Situation
+                ergeben, gegen eine Verarbeitung auf Grundlage
+                von Art. 6 Abs. 1 lit. f DSGVO Widerspruch
+                einzulegen.
+            </p>
+            <p>
+                Außerdem hast du das Recht, dich bei einer
+                Datenschutzaufsichtsbehörde zu beschweren.
+            </p>
+            <p>
+                Der Hessische Beauftragte für Datenschutz
+                und Informationsfreiheit<br>
+                <a href="https://datenschutz.hessen.de/"
+                   target="_blank" rel="noopener noreferrer">
+                    datenschutz.hessen.de
+                </a>
+            </p>
+
+            <p>Stand: Dezember 2026</p>
+        </details>
+    </footer>
+
 </body>
 
 </html>
