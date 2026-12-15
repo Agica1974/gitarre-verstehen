@@ -29,9 +29,14 @@ export default async (request) => {
 
         let user;
 
-        try {
-            user = await getAuth(app).verifyIdToken(token, true);
-        } catch {
+       try {
+            user = await getAuth(app).verifyIdToken(token);
+        } catch (error) {
+            console.error("Token-Prüfung fehlgeschlagen:",
+                error.name,
+                error.code
+            );
+
             return new Response(null, { status: 401 });
         }
 
