@@ -1,5 +1,6 @@
 
-import admin from "firebase-admin";
+import { initializeApp, getApps, cert } from "firebase-admin/app";
+import { getDatabase } from "firebase-admin/database";
 
 export const config = {
     path: "/.netlify/functions/statistik",
@@ -21,6 +22,8 @@ export default async (request) => {
         return new Response(null, { status: 403 });
     }
 
+    let phase = "Anfrage";
+
     try {
         const { type, file } = await request.json();
 
@@ -37,33 +40,55 @@ export default async (request) => {
         } else {
             return new Response(null, { status: 400 });
         }
-        console.log("Firebase-Konfiguration:", {
-    databaseURL: Boolean(process.env.FIREBASE_DATABASE_URL),
-    serviceAccount: Boolean(process.env.FIREBASE_SERVICE_ACCOUNT)
-});
 
-        if (!admin.apps.length) {
-            admin.initializeApp({
-                credential: admin.credential.cert(
-                    JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT)
-                ),
-                databaseURL: process.env.FIREBASE_DATABASE_URL
-            });
+        phase = "Konfiguration";
+
+        const databaseURL = process.env.FIREBASE_DATABASE_URL;
+        const serviceAccount = process.env.FIREBASE_SERVICE_ACCOUNT;
+
+        if (!databaseURL || !serviceAccount) {
+            throw new Error("Konfiguration fehlt");
         }
+
+        phase = "JSON-Verarbeitung";
+
+        const credentials = JSON.parse(serviceAccount);
+
+        phase = "Firebase-Initialisierung";
+
+        const app = getApps().length
+            ? getApps()[0]
+            : initializeApp({
+                credential: cert(credentials),
+                databaseURL: databaseURL
+            });
+
+        phase = "Datenbankverbindung";
+
+        const db = getDatabase(app);
 
         const date = new Intl.DateTimeFormat("sv-SE", {
             timeZone: "Europe/Berlin"
         }).format(new Date());
 
-        const ref = admin.database()
-            .ref(`statistik/${date}/${counter}`);
+        const ref = db.ref(`statistik/${date}/${counter}`);
+
+        phase = "Zaehler aktualisieren";
 
         await ref.transaction(value => (value || 0) + 1);
+
+        console.log("Statistik erfolgreich:", counter);
 
         return new Response(null, { status: 204 });
 
     } catch (error) {
-        console.error("Statistikfehler:", error.name, error.code || "unknown");
+        console.error(
+            "Statistikfehler:",
+            phase,
+            error.name,
+            error.code || "unknown"
+        );
+
         return new Response(null, { status: 500 });
     }
 };
