@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Gitarre verstehen – Statistik</title>
+    <link rel="stylesheet" href="admin.css">
+    <script type="module" src="admin.js"></script>
+</head>
+<body>
+
+    <header>
+        <img src="logo.jpg" alt="Logo" class="logo">
+        <h1>Gitarre verstehen</h1>
+        <p>Statistik-Dashboard</p>
+    </header>
+
+    <main>
+
+        <section id="loginPanel" class="panel">
+            <h2>Administrator-Anmeldung</h2>
+
+            <form id="loginForm">
+                <label for="email">E-Mail-Adresse</label>
+                <input type="email" id="email"
+                       autocomplete="username" required>
+
+                <label for="password">Passwort</label>
+                <input type="password" id="password"
+                       autocomplete="current-password" required>
+
+                <button type="submit">Anmelden</button>
+
+                <p id="loginError" role="alert"></p>
+            </form>
+        </section>
+
+        <section id="dashboard" hidden>
+
+            <div class="toolbar">
+                <button id="refreshButton">Aktualisieren</button>
+                <button id="logoutButton">Abmelden</button>
+            </div>
+
+            <div class="period-selector">
+                <button data-period="today">Heute</button>
+                <button data-period="month" class="active">Monat</button>
+                <button data-period="all">Gesamt</button>
+            </div>
+
+            <div class="stats-grid">
+
+                <article class="panel">
+                    <h3>Seitenaufrufe</h3>
+                    <div class="stat-value" id="pageviews">0</div>
+                </article>
+
+                <article class="panel">
+                    <h3>PDF-Downloads</h3>
+                    <div class="stat-value" id="downloads">0</div>
+                </article>
+
+            </div>
+
+            <section class="panel">
+                <h2>Seitenaufrufe im Zeitverlauf</h2>
+                <div id="chart"></div>
+            </section>
+
+            <section class="panel">
+                <h2>Beliebteste Downloads</h2>
+                <div id="downloadList"></div>
+            </section>
+
+            <p id="lastUpdated"></p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Gitarre verstehen · Interner Verwaltungsbereich
+    </footer>
+
+</body>
+</html>
