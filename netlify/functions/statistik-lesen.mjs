@@ -63,5 +63,6 @@ export default async (request) => {
         );
 
         return new Response(null, { status: 500 });
+        
     }
 };
