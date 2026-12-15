@@ -37,6 +37,10 @@ export default async (request) => {
         } else {
             return new Response(null, { status: 400 });
         }
+        console.log("Firebase-Konfiguration:", {
+    databaseURL: Boolean(process.env.FIREBASE_DATABASE_URL),
+    serviceAccount: Boolean(process.env.FIREBASE_SERVICE_ACCOUNT)
+});
 
         if (!admin.apps.length) {
             admin.initializeApp({
@@ -59,7 +63,7 @@ export default async (request) => {
         return new Response(null, { status: 204 });
 
     } catch (error) {
-        console.error("Statistikfehler:", error.code || "unknown");
+        console.error("Statistikfehler:", error.name, error.code || "unknown");
         return new Response(null, { status: 500 });
     }
 };
