@@ -19,6 +19,6 @@
   },
   "homepage": "https://github.com/Agica1974/gitarre-verstehen#readme",
   "dependencies": {
-    "firebase-admin": "^14.6.0"
+    "firebase-admin": "13.10.0"
   }
 }
