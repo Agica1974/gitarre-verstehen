@@ -12,6 +12,7 @@ export const config = {
 };
 
 export default async (request) => {
+    
     console.log("Node.js-Laufzeit:", process.version);
 
     if (request.method !== "POST") {
