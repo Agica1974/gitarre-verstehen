@@ -1,3 +1,2 @@
 [functions."statistik-lesen"]
   node_bundler = "esbuild"
-  external_node_modules = ["firebase-admin", "jwks-rsa", "jose"]
