@@ -471,4 +471,30 @@
                                                 }
                                             }
 
+                        .synced-lyrics {
+                        max-height: 320px;
+                        overflow-y: auto;
+                        background: #0d1929;
+                        border: 1px solid #344458;
+                        border-radius: 12px;
+                        padding: 18px;
+                        margin-top: 15px;
+                        scroll-behavior: smooth;
+                    }
+
+                    .synced-lyrics p {
+                        color: #aab6c5;
+                        font-size: 16px;
+                        line-height: 1.6;
+                        padding: 6px 10px;
+                        margin: 4px 0;
+                        border-radius: 6px;
+                        transition: all 0.2s ease;
+                    }
+
+                    .synced-lyrics p.active {
+                        color: #82d8b7;
+                        background: rgba(130, 216, 183, 0.1);
+                        font-weight: bold;
+                    }
     
