@@ -36,7 +36,9 @@ document.addEventListener("click", (event) => {
 });
 
 async function initSyncedLyrics() {
-    const video = document.getElementById("lyricsVideo");
+    const video = document.querySelector(
+    "#von-links-nach-rechts .practice-video video"
+);
     const container = document.getElementById("syncedLyrics");
 
     if (!video || !container) return;

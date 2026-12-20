@@ -497,4 +497,35 @@
                         background: rgba(130, 216, 183, 0.1);
                         font-weight: bold;
                     }
+
+                    #von-links-nach-rechts .synced-lyrics {
+                        height: 568px;
+                        max-height: 568px;
+                        box-sizing: border-box;
+                        margin-top: 0;
+                        padding: 20px;
+                    }
+
+                    #von-links-nach-rechts .synced-lyrics p {
+                        font-size: 19px;
+                        line-height: 1.6;
+                        padding: 10px 12px;
+                    }
+
+                    #von-links-nach-rechts .synced-lyrics p.active {
+                        color: #82d8b7;
+                        background: rgba(130, 216, 183, 0.12);
+                        font-weight: bold;
+                    }
+
+                    @media (max-width: 768px) {
+                        #von-links-nach-rechts .synced-lyrics {
+                            height: 300px;
+                            max-height: 300px;
+                        }
+
+                        #von-links-nach-rechts .synced-lyrics p {
+                            font-size: 17px;
+                        }
+                    }
     
