@@ -622,4 +622,90 @@
     }
 
 }
+
+
+/* Von links nach rechts – synchronisierte Akkorde */
+
+#syncedLyrics .takt-block {
+    padding: 12px 8px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    color: #aab6c5;
+    transition: background 0.2s, color 0.2s;
+}
+
+#syncedLyrics .takt-line {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+#syncedLyrics .takt-word {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    white-space: pre;
+}
+
+#syncedLyrics .takt-chord {
+    display: block;
+    min-height: 20px;
+    font-size: 15px;
+    line-height: 20px;
+    font-weight: 700;
+    color: #e5c779;
+}
+
+#syncedLyrics .takt-text {
+    display: block;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+#syncedLyrics .takt-block.active {
+    background: rgba(130, 216, 183, 0.12);
+    color: #82d8b7;
+    font-weight: 700;
+}
+
+/* Darstellung auf Smartphones */
+
+@media (max-width: 768px) {
+
+    #syncedLyrics .takt-text {
+        font-size: 15px;
+    }
+
+    #syncedLyrics .takt-chord {
+        font-size: 14px;
+    }
+
+}
+
+/* PDF-Buttons auf großen Bildschirmen nebeneinander */
+
+@media (min-width: 1024px) {
+
+    .practice-pdf {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-content: flex-start;
+        gap: 10px;
+    }
+
+    .practice-pdf > .synced-lyrics,
+    .practice-pdf > iframe {
+        width: 100%;
+        flex: 0 0 100%;
+    }
+
+    .practice-pdf > .button {
+        width: auto;
+        margin: 0;
+    }
+
+}
     
