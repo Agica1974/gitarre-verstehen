@@ -769,28 +769,40 @@
 
     /* Nach-oben-Button */
 
+    /* Nach-oben-Button mittig unter der Unterstützung */
+
+.back-to-top-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
     .back-to-top {
-        position: fixed;
-        right: 22px;
-        bottom: 22px;
-        width: 44px;
-        height: 44px;
+        position: static;
         display: flex;
         align-items: center;
         justify-content: center;
+        width: 44px;
+        height: 44px;
         background: #e5c779;
         color: #0d1929;
         border-radius: 50%;
         font-size: 24px;
         font-weight: bold;
         text-decoration: none;
-        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
-        z-index: 1000;
         transition: transform 0.2s;
     }
 
     .back-to-top:hover {
         transform: translateY(-4px);
+    }
+
+    .back-to-top-container span {
+        color: #e5c779;
+        font-size: 13px;
     }
 
     /* Anpassung für Smartphones */
@@ -825,3 +837,8 @@
             scroll-behavior: auto;
         }
     }
+/* Abstand beim Öffnen der rechtlichen Bereiche */
+
+details.legal {
+    scroll-margin-top: 30px;
+}

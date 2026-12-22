@@ -325,7 +325,9 @@ async function initTaktLyrics() {
                 // Maximal 10 Sekunden pro Textblock.
                 // Längere Instrumentalpausen bleiben frei.
 
-                const end = Math.min(next, start + 10);
+                const end = (start >= 191 && start < 192)
+                ? next
+                : Math.min(next, start + 10);
 
                 if (time >= start && time < end) {
 
@@ -405,3 +407,26 @@ async function initTaktLyrics() {
 }
 
 initTaktLyrics();
+
+// Automatisch zum geöffneten rechtlichen Bereich scrollen
+
+document.querySelectorAll("details.legal").forEach(details => {
+
+    details.addEventListener("toggle", () => {
+
+        if (details.open) {
+
+            requestAnimationFrame(() => {
+
+                details.scrollIntoView({
+                    behavior: "smooth",
+                    block: "start"
+                });
+
+            });
+
+        }
+
+    });
+
+});
