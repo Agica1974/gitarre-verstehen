@@ -684,27 +684,31 @@
 
 }
 
-/* PDF-Buttons auf großen Bildschirmen nebeneinander */
+/* PDF-Buttons auf Desktop nebeneinander */
 
-@media (min-width: 1024px) {
+@media (min-width: 900px) {
 
     .practice-pdf {
-        display: flex;
-        flex-wrap: wrap;
+        display: grid;
+        grid-template-columns: auto auto;
         justify-content: center;
-        align-content: flex-start;
+        align-content: start;
         gap: 10px;
     }
 
     .practice-pdf > .synced-lyrics,
     .practice-pdf > iframe {
+        grid-column: 1 / -1;
         width: 100%;
-        flex: 0 0 100%;
+        box-sizing: border-box;
     }
 
     .practice-pdf > .button {
         width: auto;
         margin: 0;
+        padding: 12px 10px;
+        font-size: 13px;
+        white-space: nowrap;
     }
 
 }
