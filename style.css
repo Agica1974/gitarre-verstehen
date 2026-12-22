@@ -686,7 +686,7 @@
 
 /* PDF-Buttons auf Desktop nebeneinander */
 
-@media (min-width: 900px) {
+@media (min-width: 700px) {
 
     .practice-pdf {
         display: grid;
