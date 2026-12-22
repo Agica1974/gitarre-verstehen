@@ -712,4 +712,116 @@
     }
 
 }
-    
+
+
+    /* Sanftes Scrollen zu den Sprungzielen */
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    #downloads,
+    #lektionen,
+    #mitspielen,
+    #unterstuetzung {
+        scroll-margin-top: 100px;
+    }
+
+    /* Navigation im oberen Seitenbereich */
+
+    nav {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    /* Schnellnavigation unter der Begrüßung */
+
+    .quick-navigation {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+        margin-top: 28px;
+    }
+
+    .quick-navigation .button {
+        margin: 0;
+        width: auto;
+        text-align: center;
+    }
+
+    /* Freiwillige Unterstützung */
+
+    .quick-support {
+        display: block;
+        flex-basis: 100%;
+        margin-top: 10px;
+        color: #82d8b7;
+        font-weight: 600;
+        text-align: center;
+        text-decoration: none;
+    }
+
+    .quick-support:hover {
+        color: #e5c779;
+    }
+
+    /* Nach-oben-Button */
+
+    .back-to-top {
+        position: fixed;
+        right: 22px;
+        bottom: 22px;
+        width: 44px;
+        height: 44px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #e5c779;
+        color: #0d1929;
+        border-radius: 50%;
+        font-size: 24px;
+        font-weight: bold;
+        text-decoration: none;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        z-index: 1000;
+        transition: transform 0.2s;
+    }
+
+    .back-to-top:hover {
+        transform: translateY(-4px);
+    }
+
+    /* Anpassung für Smartphones */
+
+    @media (max-width: 699px) {
+
+        .quick-navigation {
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .quick-navigation .button {
+            width: 100%;
+            max-width: 320px;
+            box-sizing: border-box;
+        }
+
+        .back-to-top {
+            right: 12px;
+            bottom: 12px;
+            width: 38px;
+            height: 38px;
+            font-size: 20px;
+        }
+
+    }
+
+    /* Barrierefreiheit */
+
+    @media (prefers-reduced-motion: reduce) {
+        html {
+            scroll-behavior: auto;
+        }
+    }
