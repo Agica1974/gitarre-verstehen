@@ -109,6 +109,7 @@ async function initSyncedLyrics() {
             return line;
 
         }
+        container.replaceChildren();
 
         const blocks = lyrics.map(marker => {
 
