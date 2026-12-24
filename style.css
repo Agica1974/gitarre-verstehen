@@ -842,3 +842,99 @@
 details.legal {
     scroll-margin-top: 30px;
 }
+
+/* =========================================
+   Universelle Liedtext- und Akkorddarstellung
+   Für alle Mitspiellieder
+   ========================================= */
+
+.practice-item .synced-lyrics {
+    width: 100%;
+    height: 568px;
+    max-height: 568px;
+    box-sizing: border-box;
+    overflow-y: auto;
+    margin-top: 0;
+    padding: 18px;
+    text-align: left;
+    background: #0d1929;
+    border: 1px solid #344458;
+    border-radius: 12px;
+    scroll-behavior: smooth;
+}
+
+/* Textblock */
+
+.synced-lyrics .takt-block {
+    padding: 12px 8px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    color: #aab6c5;
+    transition: background 0.2s, color 0.2s;
+}
+
+/* Einzelne Liedzeile */
+
+.synced-lyrics .takt-line {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+/* Wort und zugehöriger Akkord */
+
+.synced-lyrics .takt-word {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    white-space: pre;
+}
+
+/* Goldfarbene Akkorde über dem Liedtext */
+
+.synced-lyrics .takt-chord {
+    display: block;
+    min-height: 20px;
+    font-size: 15px;
+    line-height: 20px;
+    font-weight: 700;
+    color: #e5c779;
+}
+
+/* Liedtext */
+
+.synced-lyrics .takt-text {
+    display: block;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Grüne Hervorhebung der aktuellen Zeile */
+
+.synced-lyrics .takt-block.active {
+    background: rgba(130, 216, 183, 0.12);
+    color: #82d8b7;
+    font-weight: 700;
+}
+
+/* Anpassung für Smartphones */
+
+@media (max-width: 768px) {
+
+    .practice-item .synced-lyrics {
+        height: 320px;
+        max-height: 320px;
+        padding: 12px;
+    }
+
+    .synced-lyrics .takt-text {
+        font-size: 15px;
+    }
+
+    .synced-lyrics .takt-chord {
+        font-size: 14px;
+    }
+
+}
