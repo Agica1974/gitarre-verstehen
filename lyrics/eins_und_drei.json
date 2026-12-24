@@ -63,10 +63,6 @@
       "note": "wir [Hm]finden unseren [G]Weg zu [A]zweit."
     },
     {
-  "version": 1,
-  "media": "Eins_und_drei_Vollversion_V5.mp4",
-  "markers": [
-    {
       "time": 13.312696178992624,
       "type": "Liedtext",
       "note": "[D]Du legst die Finger auf das [Hm]Holz,"
@@ -307,6 +303,6 @@
       "note": "G"
     }
   ]
-}
+
 
 }
