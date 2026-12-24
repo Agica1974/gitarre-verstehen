@@ -63,89 +63,158 @@
       "note": "wir [Hm]finden unseren [G]Weg zu [A]zweit."
     },
     {
-      "time": 84.02289674201624,
+  "version": 1,
+  "media": "Eins_und_drei_Vollversion_V5.mp4",
+  "markers": [
+    {
+      "time": 13.312696178992624,
       "type": "Liedtext",
-      "note": "[A]Zwei Takte bleiben wir [Hm]bei D,"
+      "note": "[D]Du legst die Finger auf das [Hm]Holz,"
     },
     {
-      "time": 90.89178297000369,
+      "time": 20.615847558996357,
       "type": "Liedtext",
-      "note": "[G]bei G greifst du die tiefe [A]E."
+      "note": "der [G]erste Ton ist noch ganz [A]leis."
     },
     {
-      "time": 96.8123816029759,
+      "time": 27.376451724019685,
       "type": "Liedtext",
-      "note": "Dann [D]A, die leere Saite [Hm]klingt,"
+      "note": "Die offene [D]Saite klingt so [Hm]schlicht,"
     },
     {
-      "time": 103.86182935900251,
+      "time": 33.51296362501268,
       "type": "Liedtext",
-      "note": "und [G]D uns wieder [A]heimwärts [D]bringt."
+      "note": "und plötzlich [G]weißt du, [A]wo du [D]bist."
     },
     {
-      "time": 107.30022209598064,
+      "time": 40.20131070099325,
       "type": "Liedtext",
-      "note": "Wenn [Hm]eine Saite einmal [G]fehlt,"
+      "note": "Ein Ton geht [Hm]tief, dann klingt der [G]Akkord,"
     },
     {
-      "time": 112.42774473400874,
+      "time": 43.575771873009174,
       "type": "Liedtext",
-      "note": "beginnt der [D]nächste Takt [A]erneut."
+      "note": "wir halten den [D]Takt und gehen [A]fort."
     },
     {
-      "time": 116.6634348069954,
+      "time": 49.62143714802304,
       "type": "Liedtext",
       "note": "[D]Eins und drei, der [A]Bass trägt uns,"
     },
     {
-      "time": 120.07305003700482,
+      "time": 53.068221404000255,
       "type": "Liedtext",
       "note": "[Hm]zwei und vier, die [G]Saiten ruh’n nicht."
     },
     {
-      "time": 123.58109038597698,
+      "time": 56.54254846102405,
       "type": "Liedtext",
-      "note": "[D]D nach [A]G und [Hm]A zurück,"
+      "note": "[D]D nach G und [Hm]A zurück,"
     },
     {
-      "time": 126.97191461199606,
+      "time": 60.00251112499159,
       "type": "Liedtext",
       "note": "[G]Schlag für Schlag wächst [A]Stück für Stück."
     },
     {
-      "time": 130.31904930797657,
+      "time": 63.039262207020016,
       "type": "Liedtext",
       "note": "[D]Eins und drei, ganz [A]ruhig dabei,"
     },
     {
-      "time": 161.4112593100135,
+      "time": 66.49130546800191,
+      "type": "Liedtext",
+      "note": "wir [Hm]finden unseren [G]Weg zu [A]zweit."
+    },
+    {
+      "time": 77.9227667470152,
+      "type": "Liedtext",
+      "note": "[A]Zwei Takte bleiben wir [Hm]bei D,"
+    },
+    {
+      "time": 84.02289674201624,
+      "type": "Liedtext",
+      "note": "[G]bei G greifst du die tiefe [A]E."
+    },
+    {
+      "time": 90.89178297000369,
+      "type": "Liedtext",
+      "note": "Dann [D]A, die leere Saite [Hm]klingt,"
+    },
+    {
+      "time": 96.8123816029759,
+      "type": "Liedtext",
+      "note": "und [G]D uns wieder [A]heimwärts [D]bringt."
+    },
+    {
+      "time": 103.86182935900251,
+      "type": "Liedtext",
+      "note": "Wenn [Hm]eine Saite einmal [G]fehlt,"
+    },
+    {
+      "time": 107.30022209598064,
+      "type": "Liedtext",
+      "note": "beginnt der [D]nächste Takt [A]erneut."
+    },
+    {
+      "time": 112.42774473400874,
+      "type": "Liedtext",
+      "note": "[D]Eins und drei, der [A]Bass trägt uns,"
+    },
+    {
+      "time": 116.6634348069954,
+      "type": "Liedtext",
+      "note": "[Hm]zwei und vier, die [G]Saiten ruh’n nicht."
+    },
+    {
+      "time": 120.07305003700482,
+      "type": "Liedtext",
+      "note": "[D]D nach [A]G und [Hm]A zurück,"
+    },
+    {
+      "time": 123.58109038597698,
+      "type": "Liedtext",
+      "note": "[G]Schlag für Schlag wächst [A]Stück für Stück."
+    },
+    {
+      "time": 126.97191461199606,
+      "type": "Liedtext",
+      "note": "[D]Eins und drei, ganz [A]ruhig dabei,"
+    },
+    {
+      "time": 130.31904930797657,
       "type": "Liedtext",
       "note": "wir [Hm]finden unseren [G]Weg zu [D]zweit."
     },
     {
-      "time": 168.87189969300272,
+      "time": 161.4112593100135,
       "type": "Liedtext",
       "note": "Instrumental"
     },
     {
-      "time": 175.8887901510018,
+      "time": 168.87189969300272,
       "type": "Liedtext",
       "note": "[D]2 Takte – [Hm]2 Takte – [G]2 Takte – [A]2 Takte"
     },
     {
-      "time": 182.86126377999395,
+      "time": 175.8887901510018,
       "type": "Liedtext",
       "note": "[Hm]2 Takte – [G]1 Takt – [D]1 Takt – [G]2 Takte – [A]2 Takte"
     },
     {
-      "time": 188.71875858701168,
+      "time": 182.86126377999395,
       "type": "Liedtext",
       "note": "[G]Nicht schneller werden, nicht zu [D]viel,"
     },
     {
-      "time": 193.139844005004,
+      "time": 188.71875858701168,
       "type": "Liedtext",
       "note": "[Hm]lass jedem Ton ein wenig [A]Raum."
+    },
+    {
+      "time": 193.139844005004,
+      "type": "Liedtext",
+      "note": "[G]Die Hand erinnert sich [D]daran,"
     },
     {
       "time": 193.3306557,
@@ -160,7 +229,7 @@
     {
       "time": 196.5175703329824,
       "type": "Liedtext",
-      "note": "[G]Die Hand erinnert sich [D]daran,"
+      "note": "was [Hm]heute erst [A]beginnen [D]kann."
     },
     {
       "time": 196.9814370890003,
@@ -170,7 +239,7 @@
     {
       "time": 199.93212900800168,
       "type": "Liedtext",
-      "note": "was [Hm]heute erst [A]beginnen [D]kann."
+      "note": "[D]Eins und drei, der [A]Bass trägt uns,"
     },
     {
       "time": 200.78276684000025,
@@ -185,7 +254,7 @@
     {
       "time": 203.18399756098174,
       "type": "Liedtext",
-      "note": "[D]Eins und drei, der [A]Bass trägt uns,"
+      "note": "[Hm]zwei und vier, die [G]Saiten ruh’n nicht."
     },
     {
       "time": 204.1352561,
@@ -195,7 +264,7 @@
     {
       "time": 206.74883355701624,
       "type": "Liedtext",
-      "note": "[Hm]zwei und vier, die [G]Saiten ruh’n nicht."
+      "note": "[D]D nach G und [Hm]A zurück,"
     },
     {
       "time": 207.2805002,
@@ -215,7 +284,7 @@
     {
       "time": 213.92248641699322,
       "type": "Liedtext",
-      "note": "[D]D nach G und [Hm]A zurück,"
+      "note": "[G]Schlag für Schlag wächst [A]Stück für Stück."
     },
     {
       "time": 214.315131,
@@ -233,14 +302,11 @@
       "note": "H-mol"
     },
     {
-      "time": 218.9747558520205,
-      "type": "Liedtext",
-      "note": "[G]Schlag für Schlag wächst [A]Stück für Stück."
-    },
-    {
       "time": 228.7364763,
       "type": "Bildwechsel",
       "note": "G"
     }
   ]
+}
+
 }
