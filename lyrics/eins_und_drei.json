@@ -1,67 +1,7 @@
 {
   "version": 1,
-  "media": "Eins_und_drei_Vollversion_V4.mp4",
+  "media": "Eins_und_drei_Vollversion_V5.mp4",
   "markers": [
-    {
-      "time": 13.312696178992624,
-      "type": "Liedtext",
-      "note": "[D]Du legst die Finger auf das [Hm]Holz,"
-    },
-    {
-      "time": 20.615847558996357,
-      "type": "Liedtext",
-      "note": "der [G]erste Ton ist noch ganz [A]leis."
-    },
-    {
-      "time": 27.376451724019685,
-      "type": "Liedtext",
-      "note": "Die offene [D]Saite klingt so [Hm]schlicht,"
-    },
-    {
-      "time": 33.51296362501268,
-      "type": "Liedtext",
-      "note": "und plötzlich [G]weißt du, [A]wo du [D]bist."
-    },
-    {
-      "time": 40.20131070099325,
-      "type": "Liedtext",
-      "note": "Ein Ton geht [Hm]tief, dann klingt der [G]Akkord,"
-    },
-    {
-      "time": 43.575771873009174,
-      "type": "Liedtext",
-      "note": "wir halten den [D]Takt und gehen [A]fort."
-    },
-    {
-      "time": 49.62143714802304,
-      "type": "Liedtext",
-      "note": "[D]Eins und drei, der [A]Bass trägt uns,"
-    },
-    {
-      "time": 53.068221404000255,
-      "type": "Liedtext",
-      "note": "[Hm]zwei und vier, die [G]Saiten ruh’n nicht."
-    },
-    {
-      "time": 56.54254846102405,
-      "type": "Liedtext",
-      "note": "[D]D nach G und [Hm]A zurück,"
-    },
-    {
-      "time": 60.00251112499159,
-      "type": "Liedtext",
-      "note": "[G]Schlag für Schlag wächst [A]Stück für Stück."
-    },
-    {
-      "time": 63.039262207020016,
-      "type": "Liedtext",
-      "note": "[D]Eins und drei, ganz [A]ruhig dabei,"
-    },
-    {
-      "time": 66.49130546800191,
-      "type": "Liedtext",
-      "note": "wir [Hm]finden unseren [G]Weg zu [A]zweit."
-    },
     {
       "time": 13.312696178992624,
       "type": "Liedtext",
@@ -303,6 +243,4 @@
       "note": "G"
     }
   ]
-
-
 }
